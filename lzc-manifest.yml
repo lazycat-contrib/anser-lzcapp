@@ -104,8 +104,8 @@ application:
         });
 services:
   anser:
-    # upstream: ghcr.io/ca-x/anser:0.20.3
-    image: registry.lazycat.cloud/czyt/ca-x/anser:8593e39cf7698730
+    # upstream: ghcr.io/ca-x/anser:0.21.1
+    image: registry.lazycat.cloud/czyt/ca-x/anser:4fe8ae49fdd96160
     run_as: "10001:10001"
     binds:
       - /lzcapp/var:/data
